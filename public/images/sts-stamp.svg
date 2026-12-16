@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="INSPECTION SURVEILLANCE SAFETY TECHNICAL Official Stamp">
+  <defs>
+    <path id="stsTopArc" d="M 32,120 A 88,88 0 1,1 208,120"/>
+    <path id="stsBottomArc" d="M 212,124 A 92,92 0 0,1 28,124"/>
+  </defs>
+
+  <!-- Double Circular Stamp Ring -->
+  <circle cx="120" cy="120" r="110" fill="none" stroke="#1B365D" stroke-width="4"/>
+  <circle cx="120" cy="120" r="103" fill="none" stroke="#1B365D" stroke-width="1.5"/>
+  <circle cx="120" cy="120" r="70" fill="none" stroke="#1B365D" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="120" cy="120" r="64" fill="none" stroke="#1B365D" stroke-width="1.2"/>
+
+  <!-- Top Curved Company Name -->
+  <text fill="#1B365D" font-family="Arial, Helvetica, sans-serif" font-size="10.8" font-weight="800" letter-spacing="0.8">
+    <textPath href="#stsTopArc" startOffset="50%" text-anchor="middle">
+      INSPECTION SURVEILLANCE SAFETY TECHNICAL
+    </textPath>
+  </text>
+
+  <!-- Bottom Curved Arabic / KSA -->
+  <text fill="#1B365D" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.2">
+    <textPath href="#stsBottomArc" startOffset="50%" text-anchor="middle">
+      FOR INSPECTION • RIYADH - KSA
+    </textPath>
+  </text>
+
+  <!-- Center Emblem -->
+  <text x="120" y="103" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="900" letter-spacing="2" fill="#1B365D">ISS</text>
+  <line x1="72" y1="112" x2="168" y2="112" stroke="#1B365D" stroke-width="1.5"/>
+  <text x="120" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="800" letter-spacing="1.5" fill="#1B365D">CERTIFIED &amp; APPROVED</text>
+  <line x1="72" y1="135" x2="168" y2="135" stroke="#1B365D" stroke-width="1.5"/>
+  <text x="120" y="152" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#1B365D">CR NO: 7055544238</text>
+</svg>

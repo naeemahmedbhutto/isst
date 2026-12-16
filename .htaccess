@@ -1,0 +1,59 @@
+Options -Indexes
+
+<IfModule mod_negotiation.c>
+    Options -MultiViews
+</IfModule>
+
+# Defense-in-depth: block hidden/sensitive root files even if mod_rewrite is disabled
+<FilesMatch "^(\..*|artisan|composer\.(json|lock)|package(-lock)?\.json|phpunit\.xml(\.dist)?|README\.md)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Handle Authorization Header
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Handle X-XSRF-Token Header
+    RewriteCond %{HTTP:X-XSRF-Token} .
+    RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
+
+    # Block hidden files & folders (.env, .env.example, .git, .htaccess, etc.) except .well-known
+    RewriteRule (^|/)\.(?!well-known(/|$)) - [F,L]
+
+    # Block direct web access to internal Laravel directories & sensitive root files
+    RewriteRule ^(app|bootstrap|config|database|resources|routes|storage|tests|vendor)(/|$) - [F,L,NC]
+    RewriteRule ^(artisan|composer\.(json|lock)|package(-lock)?\.json|phpunit\.xml(\.dist)?|README\.md)$ - [F,L,NC]
+
+    # Block PHP/script execution inside uploaded files directory
+    RewriteRule ^(public/)?uploads/.*\.(php[0-9]?|phtml|phar|pl|py|cgi|sh)$ - [F,L,NC]
+
+    # Stop rewriting once routed to the root front controller
+    RewriteRule ^index\.php(/|$) - [L,NC]
+
+    # Pass requests already targeting /public/* through to public/.htaccess
+    RewriteRule ^public(/.*)?$ - [L]
+
+    # Serve static assets stored inside public/ when DocumentRoot points to the project root
+    RewriteRule ^(css|images|uploads|js|fonts|build)/(.+)$ public/$1/$2 [L,NC]
+    RewriteRule ^robots\.txt$ public/robots.txt [L,NC]
+    RewriteCond %{DOCUMENT_ROOT}/public/$1 -f
+    RewriteRule ^(.+)$ public/$1 [L]
+
+    # Redirect Trailing Slashes If Not A Folder (GET/HEAD only)
+    RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^(.+)$ %1 [L,R=301]
+
+    # Send all remaining requests to the root Laravel front controller (index.php)
+    RewriteRule ^ index.php [L]
+</IfModule>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#87CEEB"/>
+      <stop offset="60%" stop-color="#E0F7FA"/>
+      <stop offset="100%" stop-color="#FFF9C4"/>
+    </linearGradient>
+    <linearGradient id="yellowInflat" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFEB3B"/>
+      <stop offset="50%" stop-color="#FBC02D"/>
+      <stop offset="100%" stop-color="#F57F17"/>
+    </linearGradient>
+    <linearGradient id="blackStripe" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#424242"/>
+      <stop offset="100%" stop-color="#212121"/>
+    </linearGradient>
+    <linearGradient id="blueBase" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#29B6F6"/>
+      <stop offset="100%" stop-color="#0288D1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground / Tent Arena Background -->
+  <rect width="400" height="250" fill="url(#skyGrad)"/>
+  <!-- Festival Tent Poles & Roof in background -->
+  <polygon points="0,90 200,30 400,90 400,140 0,140" fill="#B0BEC5" opacity="0.45"/>
+  <rect x="0" y="130" width="400" height="120" fill="#CFD8DC"/>
+
+  <!-- Inflatable Base Arena -->
+  <!-- Outer boundary wall / Octagonal interactive ring -->
+  <polygon points="40,210 110,235 290,235 360,210 380,165 330,135 70,135 20,165" fill="#E65100" opacity="0.3"/>
+
+  <!-- Inflatable Pillars (Yellow & Hazard Stripes) -->
+  <!-- Back Pillars -->
+  <rect x="90" y="100" width="28" height="60" rx="12" fill="url(#yellowInflat)"/>
+  <rect x="282" y="100" width="28" height="60" rx="12" fill="url(#yellowInflat)"/>
+  <rect x="186" y="90" width="28" height="70" rx="12" fill="url(#yellowInflat)"/>
+
+  <!-- Slide Ramp / Climbing Mountain in Center -->
+  <path d="M 130 170 L 200 80 L 270 170 Z" fill="url(#blueBase)"/>
+  <path d="M 175 90 L 200 80 L 225 90 L 210 170 L 190 170 Z" fill="#E0E0E0"/>
+  <!-- Steps / Climbing Footholds -->
+  <rect x="192" y="100" width="16" height="6" rx="2" fill="#D32F2F"/>
+  <rect x="190" y="115" width="20" height="6" rx="2" fill="#FBC02D"/>
+  <rect x="188" y="130" width="24" height="6" rx="2" fill="#388E3C"/>
+  <rect x="186" y="145" width="28" height="6" rx="2" fill="#1976D2"/>
+
+  <!-- Left Slide Surface -->
+  <path d="M 130 170 L 175 90 L 190 170 Z" fill="#FFC107" opacity="0.9"/>
+  <!-- Right Slide Surface -->
+  <path d="M 270 170 L 225 90 L 210 170 Z" fill="#FFC107" opacity="0.9"/>
+
+  <!-- Inflatable Protective Front Ring Wall -->
+  <!-- Left Side Wall -->
+  <path d="M 40 180 Q 80 205 130 215 L 130 175 Q 80 165 40 145 Z" fill="url(#yellowInflat)"/>
+  <!-- Hazard Diagonal Stripes -->
+  <path d="M 55 186 L 75 194 L 65 155 L 45 147 Z" fill="url(#blackStripe)"/>
+  <path d="M 95 202 L 115 210 L 105 171 L 85 163 Z" fill="url(#blackStripe)"/>
+
+  <!-- Right Side Wall -->
+  <path d="M 360 180 Q 320 205 270 215 L 270 175 Q 320 165 360 145 Z" fill="url(#yellowInflat)"/>
+  <path d="M 345 186 L 325 194 L 335 155 L 355 147 Z" fill="url(#blackStripe)"/>
+  <path d="M 305 202 L 285 210 L 295 171 L 315 163 Z" fill="url(#blackStripe)"/>
+
+  <!-- Front Center Wall & Entrance -->
+  <path d="M 130 215 Q 200 230 270 215 L 270 185 Q 200 198 130 185 Z" fill="url(#yellowInflat)"/>
+  <!-- Black & Yellow Front Bumper -->
+  <rect x="145" y="196" width="110" height="18" rx="4" fill="url(#blackStripe)"/>
+  <rect x="160" y="200" width="15" height="10" fill="#FFEB3B"/>
+  <rect x="192" y="200" width="15" height="10" fill="#FFEB3B"/>
+  <rect x="225" y="200" width="15" height="10" fill="#FFEB3B"/>
+
+  <!-- Front Inflatable Columns with Black Cones -->
+  <rect x="35" y="145" width="22" height="60" rx="11" fill="url(#yellowInflat)"/>
+  <circle cx="46" cy="148" r="11" fill="url(#blackStripe)"/>
+
+  <rect x="343" y="145" width="22" height="60" rx="11" fill="url(#yellowInflat)"/>
+  <circle cx="354" cy="148" r="11" fill="url(#blackStripe)"/>
+
+  <!-- Inflatable Air Blower Tube in back-left -->
+  <path d="M 30 195 Q 15 205 10 218 L 22 222 Q 25 210 40 200 Z" fill="#455A64"/>
+  <!-- Small Blower Box -->
+  <rect x="2" y="212" width="18" height="16" rx="2" fill="#D32F2F"/>
+
+  <!-- Title Badge Overlay -->
+  <rect x="245" y="12" width="145" height="22" rx="4" fill="#004F9F" opacity="0.85"/>
+  <text x="317" y="27" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">INFLATABLE DEVICE PHOTO</text>
+</svg>
+

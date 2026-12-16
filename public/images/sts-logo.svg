@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="INSPECTION SURVEILLANCE SAFETY TECHNICAL Logo">
+  <defs>
+    <linearGradient id="stsNavyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B2845"/>
+      <stop offset="100%" stop-color="#0F3A78"/>
+    </linearGradient>
+    <linearGradient id="stsGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2B938"/>
+      <stop offset="100%" stop-color="#C88A0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Shield / Octagon -->
+  <polygon points="68,12 152,12 208,68 208,152 152,208 68,208 12,152 12,68" fill="url(#stsNavyGrad)" stroke="url(#stsGoldGrad)" stroke-width="6"/>
+  <polygon points="73,22 147,22 198,73 198,147 147,198 73,198 22,147 22,73" fill="#FFFFFF" stroke="#1B2845" stroke-width="2"/>
+
+  <!-- Top Crest Accent -->
+  <path d="M56 62 H164" stroke="url(#stsGoldGrad)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Monogram ISS -->
+  <text x="110" y="108" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="44" letter-spacing="3" fill="#1B2845">ISS</text>
+
+  <!-- Gold Divider -->
+  <rect x="46" y="118" width="128" height="4" rx="2" fill="url(#stsGoldGrad)"/>
+
+  <!-- Subtitle -->
+  <text x="110" y="139" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="11.5" letter-spacing="1.2" fill="#0F3A78">SURVEILLANCE &amp; SAFETY</text>
+  <text x="110" y="155" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="10.5" letter-spacing="1" fill="#1B2845">TECHNICAL INSPECTION</text>
+
+  <!-- Bottom Checkmark Shield Badge -->
+  <path d="M96 168 L106 178 L125 160" fill="none" stroke="#15803D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
